@@ -1,0 +1,5 @@
+python-chebai is an API developed for Chebifier, a tool engineered to automate semantic classification within the ChEBI ontology using AI techniques. ChEBI serves as a vast ontology for biologically relevant chemistry, interconnecting chemical structures with meaningful biological and chemical categories. Utilizing a neuro-symbolic AI approach, ChEBai harnesses the ontology's structure to facilitate a learning system that continuously adapts and learns from expanding data, contributing significantly to data-driven chemical knowledge discovery.
+
+The tool is built using the Pytorch Lightning framework. To learn more about the framework please refer to the official pytorch lightning documentation : [Pytorch Lightning docs](https://lightning.ai/docs/pytorch/stable/)
+
+For quick setup and usage instructions, please refer to the [README.md](https://github.com/ChEB-AI/python-chebai/blob/579611ed52d3089cdbecc66d2a90bab3b0ae2a02/README.md) file.
