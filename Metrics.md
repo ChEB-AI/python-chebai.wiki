@@ -1,4 +1,4 @@
-# Default Metrics in ChEB-AI 
+# Metrics implemented in ChEB-AI 
 1. **F1 score**:
     - **_Micro F1 score_**: Utilizes the standard implementation provided by `MultilabelF1Score` from the `torchmetrics` library.
     - **_Macro F1 score_**: Custom implementation by extending the `torchmetrics.Metric`, the abstract base class for all metrics.
@@ -25,8 +25,10 @@ To change which metrics appear in the names of checkpoints:
     
 2. Provide additional information such as the name of the metric to the `monitor` parameter, and other relevant parameters in the configuration file.
 
-# Adding Custom Metrics
-To add custom metrics, whether from `torchmetrics` or with a custom implementation:
+By default, the checkpoint names will include the validation loss, micro-f1 and macro-f1, see `configs/training/default_callbacks.yml`
+
+# Adding New Metrics
+The easiest way to add a new metric is taking the `torchmetrics` implementation. But custom implementations can be integrated as well:
 
 1. To add a new metric from the `torchmetrics` library:
 
@@ -40,4 +42,4 @@ To add custom metrics, whether from `torchmetrics` or with a custom implementati
     - Implement the `update` method to update the state variables after each batch.
     - Implement the `compute` method to compute the metric score after each epoch.
     - Add a new config file as mentioned above, and provide the class path of this custom implementation.
-    - Refer to `torchmetrics.Metric` documentation for additional information.
+    - For a more detailed explanation, see the [torchmetrics tutorial](https://lightning.ai/docs/torchmetrics/stable/pages/implement.html)
