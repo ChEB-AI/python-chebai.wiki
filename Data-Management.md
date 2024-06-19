@@ -22,19 +22,23 @@ Upon loading the ontology data, ChEBai undergoes preprocessing, including hierar
 
 ## Data folder structure
 Data is organized within the following directory structure:
+
+Contains the raw chebi data (in `.obo` format) which is downloaded from respective chebi website
 ```
-data/${dataset_name}/${chebi_version}/raw/
+data/${chebi_version}/${dataset_name}/raw/
 ```
- 
-- The raw dataset contains SMILES strings and class columns with boolean values, stored in .pkl format.
+Contains the processed data with SMILES strings and class columns with boolean values, stored in `.pkl` format, along with `classes.txt` file containing the list of classes for the data
+```
+data/${chebi_version}/${dataset_name}/processed/
+```
+Contains the processed data in `.pt` format which is compatible with the `torch` library
 ``` 
-data/${dataset_name}/${chebi_version}/processed/${reader_name}/
+data/${chebi_version}/${dataset_name}/processed/${reader_name}/
 ```
+
 - ${dataset_name} represents the _name attribute of the DataModule used.
 - ${chebi_version} refers to the ChEBI version.
 - ${reader_name} denotes the name attribute of the associated Reader class.
-
-In the processed directory, `.pt` is used instead of `.pkl`.
 
 For cross-validation, the folds are stored as `cv_${n_folds}_fold/fold_{fold_index}_train.pkl` 
 and `cv_${n_folds}_fold/fold_{fold_index}_validation.pkl` in the raw directory.
