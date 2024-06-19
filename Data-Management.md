@@ -23,15 +23,15 @@ Upon loading the ontology data, ChEBai undergoes preprocessing, including hierar
 ## Data folder structure
 Data is organized within the following directory structure:
 
-Contains the raw chebi data (in `.obo` format) which is downloaded from respective chebi website
+Contains the raw chebi data (`chebi.obo`) which is downloaded from respective chebi website
 ```
 data/${chebi_version}/${dataset_name}/raw/
 ```
-Contains the processed data with SMILES strings and class columns with boolean values, stored in `.pkl` format, along with `classes.txt` file containing the list of classes for the data
+Contains the processed data (`data.pkl`) with SMILES strings and class columns with boolean values, along with `classes.txt` file containing the list of classes for the data
 ```
 data/${chebi_version}/${dataset_name}/processed/
 ```
-Contains the processed data in `.pt` format which is compatible with the `torch` library
+Contains the encoded data (`data.pt`), in a format which is compatible with the `torch` library
 ``` 
 data/${chebi_version}/${dataset_name}/processed/${reader_name}/
 ```
