@@ -19,6 +19,13 @@ To change only the version of the train and validation sets independently of the
 
 Upon loading the ontology data, ChEBai undergoes preprocessing, including hierarchy extraction and division into train, validation, and test sets. During preprocessing, a filter is applied to consider only chemical entities with a minimum number of subclasses (e.g., 50 or 100) annotated with SMILES (Simplified Molecular Input Line Entry System) strings.
 
+Here is an overview of the training pipeline (shared by all data modules):
+
+<img width="571" height="771" alt="chebai_std_data_processing" src="https://github.com/user-attachments/assets/99f30aa6-1e8a-4b0e-90ca-3ec0b78391d3" />
+
+ChEBI data has a more specialised processing pipeline: 
+
+<img width="1351" height="931" alt="chebai_chebi_data_processing" src="https://github.com/user-attachments/assets/ff9a61ce-d487-4e0d-a786-836dc033bdf5" />
 
 ## Data folder structure
 Data is organized within the following directory structure:
@@ -40,12 +47,13 @@ data/${chebi_version}/${dataset_name}/processed/${reader_name}/
 - ${chebi_version} refers to the ChEBI version.
 - ${reader_name} denotes the name attribute of the associated Reader class.
 
-For cross-validation, the folds are stored as `cv_${n_folds}_fold/fold_{fold_index}_train.pkl` 
+For cross-validation (not actively maintained), the folds are stored as `cv_${n_folds}_fold/fold_{fold_index}_train.pkl` 
 and `cv_${n_folds}_fold/fold_{fold_index}_validation.pkl` in the raw directory.
 
 
 ## GOUniProt Data folder Structure
 
+The following refers to the chebai-extension in [python-chebai-proteins](https://github.com/ChEB-AI/python-chebai-proteins).
 Data is organized within the following directory structure:
 
 Contains the raw GO ontology (`.obo`) and Swiss UniProt data (`.dat`) files. As there are no version-specific files for this dataset, the same raw files are used across all data subsets.
