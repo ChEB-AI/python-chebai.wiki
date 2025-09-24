@@ -25,7 +25,7 @@ Here is an overview of the training pipeline (shared by all data modules):
 
 ChEBI data has a more specialised processing pipeline: 
 
-<img width="1351" height="931" alt="chebai_chebi_data_processing" src="https://github.com/user-attachments/assets/ff9a61ce-d487-4e0d-a786-836dc033bdf5" />
+<img width="1051" height="731" alt="chebai_chebi_data_processing" src="https://github.com/user-attachments/assets/ff9a61ce-d487-4e0d-a786-836dc033bdf5" />
 
 ## Data folder structure
 Data is organized within the following directory structure:
