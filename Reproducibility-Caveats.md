@@ -87,4 +87,4 @@ There are certain other factors which needs to be constant between two experimen
 - Model Hyperparameters
 - Data Hyperparameters
 - Training Hyperparameters
-- Number of tokens / Vocabulary size
+- Number of tokens / Vocabulary size and indexes of the tokens are not changed. 
