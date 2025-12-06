@@ -81,4 +81,10 @@ Even after controlling all other factors, **exact equality down to every decimal
 See discussion:
 [https://github.com/ChEB-AI/python-chebai/issues/111](https://github.com/ChEB-AI/python-chebai/issues/111)
 
+### 7. Other Factors
 
+There are certain other factors which needs to be constant between two experiments one wants to compare. These factors might be based on the models, data configuration, training configuration. Below is the list abstract list of such factors:
+- Model Hyperparameters
+- Data Hyperparameters
+- Training Hyperparameters
+- Number of tokens / Vocabulary size
