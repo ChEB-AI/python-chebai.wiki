@@ -1,5 +1,5 @@
 
-## Ensuring Reproducibility
+
 
 To guarantee that our experiments and results can be reproduced reliably, we take several measures. **Exact bit-level reproducibility** depends on multiple factors, each of which is addressed in our pipeline:
 
@@ -7,7 +7,7 @@ To guarantee that our experiments and results can be reproduced reliably, we tak
 
 ### 1. Data Version
 
-Reproducibility begins with ensuring that all experiments use the **same ChEBI version**.
+Reproducibility begins with ensuring that all experiments use the **same ChEBI data version**.
 Use:
 
 ```
@@ -33,7 +33,7 @@ This ensures consistent sampling across different runs or environments.
 
 ### 3. Model Weight Initialization
 
-Model initialization randomness is controlled by PyTorch Lightning’s `seed_everything`, which we default to **0**:
+Model initialization randomness is controlled by PyTorch Lightning’s `seed_everything`, which is defaulted to **0**:
 
 ```
 --seed_everything=<seed>
@@ -64,7 +64,7 @@ We already enable this by default (see PR #101: [https://github.com/ChEB-AI/pyth
 ### 5. Numerical Precision
 
 Even with deterministic settings, results may differ if different numerical precisions are used (e.g., float16 vs float32).
-We use **32-bit precision** (float32) by default.
+We use **32-bit precision** (float32) which is the default precision.
 Lightning precision docs: [https://lightning.ai/docs/pytorch/stable/common/precision_basic.html](https://lightning.ai/docs/pytorch/stable/common/precision_basic.html)
 
 To change precision:
