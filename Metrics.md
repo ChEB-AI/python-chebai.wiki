@@ -5,6 +5,21 @@
 
 2. **Balanced Accuracy**: 
     - Computed using a custom implementation, where Balanced Accuracy is calculated as $$Balanced \space Accuracy = \frac{\text{TPR} + \text{TNR}}{2} = \frac{\frac{TP}{TP + FN} + \frac{TN}{TN+FP}}{2}$$
+
+3. **Focal Loss**
+    - Utilises the implementation provided by [this]{https://github.com/itakurah/Focal-loss-PyTorch} repository. 
+
+4. **R2 Score**:
+    - Utilises the standard implementation provided by `R2Score` from the `torchmetrics` library.
+
+5. **Mean Average Error**:
+    - Utilises the standard implementation provided by `MeanAbsoulteError` from the `torchmetrics` library.
+
+6. **Mean Squared Error**:
+    - Utilises the standard implementation provided by `MeanSquaredError` from the `torchmetrics` library.
+
+7. **Root Mean Squared Error**:
+    - Utilises the standard implementation provided by `MeanSquaredError` from the `torchmetrics` library.
     
 # Changing Tracked Metrics 
 To change which metrics are tracked during training/validation, follow these steps:
